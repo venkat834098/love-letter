@@ -1,0 +1,105 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:100px;
+  width:550px;
+  border-radius:20px;
+  text-align:center;
+  z-index:2;
+
+  animation:
+    zoomIn 1s ease,
+    cardPulse 4s ease-in-out infinite;
+}
+
+/* VIDEO */
+video{
+  width:40%;
+  border-radius:15px;
+  margin:15px 0;
+}
+
+/* BUTTON */
+button{
+  background:#ff3366;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.top-right{
+  position:fixed;
+  top:15px;
+  right:15px;
+  width:140px;
+  border-radius:15px;
+
+  animation:
+    sideDrift 6s ease-in-out infinite,
+    slowRotate 25s linear infinite,
+    breathe 4s ease-in-out infinite;
+}
+
+/* BOTTOM LEFT IMAGE */
+.bottom-left{
+  position:fixed;
+  bottom:15px;
+  left:15px;
+  width:140px;
+  border-radius:15px;
+
+  animation:
+    softBounce 4s ease-in-out infinite,
+    sideDrift 7s ease-in-out infinite,
+    breathe 5s ease-in-out infinite;
+}
+
+/* ===== DIFFERENT ANIMATIONS ===== */
+
+/* Gentle Side Drift */
+@keyframes sideDrift{
+  0%{ transform:translateX(0); }
+  50%{ transform:translateX(20px); }
+  100%{ transform:translateX(0); }
+}
+
+/* Slow Rotate */
+@keyframes slowRotate{
+  0%{ transform:rotate(0deg); }
+  100%{ transform:rotate(360deg); }
+}
+
+/* Soft Bounce */
+@keyframes softBounce{
+  0%{ transform:translateY(0); }
+  30%{ transform:translateY(-10px); }
+  60%{ transform:translateY(0); }
+  100%{ transform:translateY(0); }
+}
+
+/* Breathing Scale */
+@keyframes breathe{
+  0%{ transform:scale(1); }
+  50%{ transform:scale(1.05); }
+  100%{ transform:scale(1); }
+}
+
+/* Card Glow Pulse */
+@keyframes cardPulse{
+  0%{ box-shadow:0 0 20px rgba(0,0,0,.3); }
+  50%{ box-shadow:0 0 40px rgba(255,51,102,.6); }
+  100%{ box-shadow:0 0 20px rgba(0,0,0,.3); }
+}

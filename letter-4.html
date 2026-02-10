@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Love 💖</title>
+  <link rel="stylesheet" href="letter-4.css">
+</head>
+<body>
+
+<!-- TOP RIGHT IMAGE -->
+<img src="C:\Users\nanil\OneDrive\Pictures\Screenshots\WhatsApp Image 2026-02-09 at 3.37.48 PM.jpeg"class="top-right" alt="Love Pic 1">
+
+<!-- BOTTOM LEFT IMAGE -->
+<img src="C:\Users\nanil\OneDrive\Pictures\Screenshots\WhatsApp Image 2026-02-09 at 3.38.39 PM.jpeg" class="bottom-left" alt="Love Pic 2">
+
+<!-- CENTER CARD -->
+<div class="card">
+
+  <h1>My Dear Lahari 💕</h1>
+
+  <video controls>
+    <source src="D:\WhatsApp Video 2026-02-09 at 9.45.20 PM.mp4" type="video/mp4">
+    Your browser does not support video
+  </video>
+
+ <p>
+It was my birthday, and it became truly special because we spent it together. We went out and created so many beautiful memories in Guntur. You came straight from your college and reached at 4 PM, and that moment when we met made my day complete.
+As night fell, we went on a calm chill ride through the city. The cool the quiet roads, and being with you made everything feel magical. The most memorable moment of that night was when you rode my bike—it’s a moment I will always cherish in my heart.
+no matter how many times we fight, i am never going to stop loving you i will never give up on us. i will love you foverever. i want to spend my today, tomorrow, my entire life with you.💖🏍️
+</p>
+
+<button onclick="goBack()">Back 💕</button>
+
+</div>
+
+<script>
+function goBack(){
+  window.location.href="index.html";
+}
+
+/* Falling Hearts */
+for(let i=0;i<25;i++){
+  let heart=document.createElement("div");
+  heart.innerHTML="💖";
+  heart.className="heart";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=3+Math.random()*5+"s";
+  document.body.appendChild(heart);
+}
+
+/* Sparkles */
+for(let i=0;i<40;i++){
+  let star=document.createElement("div");
+  star.className="star";
+  star.style.top=Math.random()*100+"vh";
+  star.style.left=Math.random()*100+"vw";
+  star.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
+</html>

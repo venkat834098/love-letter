@@ -1,0 +1,117 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Floating + Heartbeat + Glow Images */
+.top-right{
+  position:fixed;
+  top:10px;
+  right:10px;
+  width:250px;
+  border-radius:15px;
+  animation: heartBeat 2s infinite, glow 2s infinite, float 3s infinite;
+}
+
+.bottom-left{
+  position:fixed;
+  bottom:10px;
+  left:10px;
+  width:250px;
+  border-radius:15px;
+  animation: heartBeat 2.5s infinite, glow 3s infinite, float 4s infinite;
+}
+
+/* Animations */
+@keyframes heartBeat{
+  0%{transform:scale(1);}
+  25%{transform:scale(1.1);}
+  50%{transform:scale(1);}
+  75%{transform:scale(1.15);}
+  100%{transform:scale(1);}
+}
+
+@keyframes glow{
+  0%{box-shadow:0 0 5px pink;}
+  50%{box-shadow:0 0 25px hotpink;}
+  100%{box-shadow:0 0 5px pink;}
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+/* Card */
+.card{
+  background:white;
+  padding:10px;
+  width:720px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.3);
+  z-index:2;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+h1{color:#ff3366;}
+p{font-size:17px;}
+
+video{
+  width:30%;
+  border-radius:20px;
+  margin:15px 0;
+}
+
+button{
+  background:#ff3366; 
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;  
+}
+
+/* Falling Hearts */
+.heart{
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  color:red;
+  animation: fall linear infinite;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh);
+    opacity:0;
+  }
+}
+
+/* Sparkles */
+.star{
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:white;
+  border-radius:50%;
+  animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle{
+  0%{opacity:0;}
+  50%{opacity:1;}
+  100%{opacity:0;}
+}

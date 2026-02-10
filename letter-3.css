@@ -1,0 +1,104 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:100px;
+  width:550px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.3);
+  z-index:2;
+  animation: zoomIn 1s ease;
+}
+
+/* CARD ANIMATION */
+@keyframes zoomIn{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* VIDEO */
+video{
+  width:40%;
+  border-radius:15px;
+  margin:15px 0;
+}
+
+/* BUTTON */
+button{
+  background:#ff3366;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+/* TOP RIGHT IMAGE */
+.top-right{
+  position:fixed;
+  top:15px;
+  right:15px;
+  width:140px;
+  border-radius:15px;
+  box-shadow:0 0 15px hotpink;
+
+  /* Animation */
+  animation: float 3s ease-in-out infinite,
+             heartbeat 2s infinite,
+             glow 2s infinite;
+}
+
+/* BOTTOM LEFT IMAGE */
+.bottom-left{
+  position:fixed;
+  bottom:15px;
+  left:15px;
+  width:250px;
+  border-radius:15px;
+  box-shadow:0 0 15px hotpink;
+
+  /* Animation */
+  animation: float 4s ease-in-out infinite,
+             heartbeat 2.5s infinite,
+             glow 3s infinite;
+}
+
+/* ===== ELEGANT FALLING ROSES ===== */
+
+.rose{
+  position: fixed;
+  top: -60px;
+  pointer-events: none;
+  z-index: 1;
+
+  animation:
+    fallRose linear infinite,
+    slowSpin linear infinite;
+}
+
+@keyframes fallRose{
+  from{ transform: translateY(-60px); }
+  to{ transform: translateY(110vh); }
+}
+
+@keyframes slowSpin{
+  from{ transform: rotate(0deg); }
+  to{ transform: rotate(360deg); }
+}

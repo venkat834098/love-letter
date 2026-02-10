@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Love 💖</title>
+  <link rel="stylesheet" href="letter-3.css">
+</head>
+<body>
+
+<img src="D:\WhatsApp Image 2026-02-09 at 3.57.48 PM.jpeg" class="top-right">
+<img src= "D:\WhatsApp Image 2026-02-09 at 7.55.22 PM.jpeg" class="bottom-left">
+
+<div class="card">
+
+  <h1>My Dear Lahari 💕</h1>
+
+  <video controls>
+    <source src="D:\WhatsApp Video 2026-02-09 at 7.55.25 PM.mp4" type="video/mp4">
+  </video>
+
+  <p>
+    Our second trip to the chirala beach was truly special. We went together in the car, and even that journey felt beautiful. You waited nearly 30 minutes for me that morning, and yes—you scolded me a lot after that. We made so many lovely memories there and clicked beautiful pictures by the sea. That beach will always remind me and you and the love we share. I love you 😘❤️”
+  </p>
+
+  <a href="index.html">
+    <button>Back 💕</button>
+  </a>
+
+</div>
+
+<script>
+setInterval(() => {
+
+  const rose = document.createElement("div");
+  rose.classList.add("rose");
+  rose.innerHTML = "🌹";
+
+  // random horizontal position
+  rose.style.left = Math.random() * 100 + "vw";
+
+  // different sizes
+  rose.style.fontSize = Math.random() * 20 + 20 + "px";
+
+  // slow fall speed
+  const fallDuration = Math.random() * 6 + 8;   // 8–14s
+  const rotateDuration = Math.random() * 20 + 20; // 20–40s
+
+  rose.style.animationDuration =
+    fallDuration + "s, " + rotateDuration + "s";
+
+  document.body.appendChild(rose);
+
+  setTimeout(() => {
+    rose.remove();
+  }, 16000);
+
+}, 600);
+</script>
+
+</body>
+</html>
